@@ -1,0 +1,51 @@
+
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;   
+  gap: 20px;         
+  margin-bottom: 20px;
+}
+
+
+.input-elm,
+.dd1,
+.dd2,
+.dd3 {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  min-width: 180px;
+  margin: 10px;
+}
+
+
+.input-elm::placeholder {
+  color: #999;
+}
+
+
+.input-elm:hover,
+.dd1:hover,
+.dd2:hover,
+.dd3:hover {
+  border-color: #555;
+}
+
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .input-elm,
+  .dd1,
+  .dd2,
+  .dd3 {
+    width: 100%;
+    min-width: auto;
+  }
+}

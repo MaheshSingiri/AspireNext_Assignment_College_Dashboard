@@ -1,0 +1,50 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+form select,
+form input,
+form textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+}
+
+form button {
+  width: 120px;
+  padding: 8px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #2563eb;
+}
+
+.review-item {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 0;
+}
+
+.review-item p {
+  margin: 2px 0;
+}
+
+
+@media (max-width: 600px) {
+  form button {
+    width: 100%;
+  }
+  .review-item p {
+    font-size: 0.9rem;
+  }
+}
